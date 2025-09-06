@@ -15,12 +15,9 @@ export class CubesService {
    */
   findAll(fileName: string): Cube[] {
 
-    fs.readFile(fileName, 'utf8', function(err, data) {   
-      if (err) throw err;   
-      return JSON.parse(data)
-    });
+    let json: string = ''
 
-    return []
+    return JSON.parse(fs.readFileSync(`./documents/${fileName}.json`, 'utf8'))
 
   }
 

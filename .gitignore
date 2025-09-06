@@ -1,5 +1,5 @@
 node_modules
-./src/documents
+/documents
 dist
 .env
 ./ui
